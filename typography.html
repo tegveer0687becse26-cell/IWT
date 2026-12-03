@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Text Wrapping</title>
+
+    <style>
+        .wrap {
+            width: 200px;
+            border: 2px solid blue;
+            overflow-wrap: normal;
+        }
+
+        .nowrap {
+            width: 200px;
+            border: 2px solid green;
+            white-space: nowrap;
+        }
+
+        .break {
+            width: 200px;
+            border: 2px solid red;
+            overflow-wrap: break-word;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>1. Text Wrapping</h2>
+    <div class="wrap">
+        This is an example of normal text wrapping.
+    </div>
+
+    <h2>2. No Wrap</h2>
+    <div class="nowrap">
+        This text will not wrap into the next line.
+    </div>
+
+    <h2>3. Text Break</h2>
+    <div class="break">
+        Thisisaverylongwordthatwillbreakautomatically
+    </div>
+
+</body>
+</html>
