@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+
+<main>
+    <body bgcolor="lightcyan">
+    
+<table width="100%" cellpadding="10" cellspacing="0">
+    <tr>
+        <td width="25%" align="center">
+            <a href="https://www.chitkara.edu.in/">
+                <img src="https://www.chitkara.edu.in/chitkara-university-logo.png"
+                     alt="Chitkara University Logo"
+                     width="160">
+            </a>
+        </td>
+
+        <td width="75%" align="center">
+            <h1>CHITKARA UNIVERSITY</h1>
+            <h2>STUDENT PORTAL 2026</h2>
+            <p><b>Your Education, Your Future</b></p>
+            <p>Academic Information | Student Resources | Registration</p>
+        </td>
+    </tr>
+</table>
+<hr>
+
+
+<table width="100%" cellpadding="10" cellspacing="0">
+<tr>
+<td width="50%" valign="top">
+
+<section id="home">
+<h2>Welcome to Student Portal</h2>
+<p>Access academic information, explore courses,
+register for programs and share your feedback.</p>
+<p>This portal helps students stay informed about
+academic activities and college resources.</p>
+
+<button type="button"
+onclick="alert('Welcome to the Student Portal!')">
+Get Started</button>
+</section>
+
+<hr>
+
+<section id="courses">
+<h2>Academic Courses</h2>
+<table border="1" cellpadding="6" cellspacing="0" width="100%">
+<tr bgcolor="#D6EAF8">
+<th>Course</th>
+<th>Duration</th>
+</tr>
+<tr><td>BCA</td><td>3 Years</td></tr>
+<tr><td>B.Tech CSE</td><td>4 Years</td></tr>
+<tr><td>BBA</td><td>3 Years</td></tr>
+<tr><td>B.Com</td><td>3 Years</td></tr>
+</table>
+<p>Our courses promote practical learning, teamwork
+and professional skill development.</p>
+</section>
+
+</td>
+
+<td width="50%" valign="top">
+
+<section id="services">
+<h2>Student Resources</h2>
+<table border="1" cellpadding="6" cellspacing="0" width="100%">
+<tr bgcolor="#D6EAF8">
+<th>Resource</th>
+<th>Purpose</th>
+</tr>
+<tr><td>Library</td><td>Books and study materials</td></tr>
+<tr><td>Computer Lab</td><td>Programming practice</td></tr>
+<tr><td>Career Guidance</td><td>Career and internship advice</td></tr>
+<tr><td>Student Support</td><td>Academic assistance</td></tr>
+</table>
+</section>
+<hr>
+<section id="registration">
+<h2>Student Registration</h2>
+<form onsubmit="alert('Registration submitted successfully!'); return false;">
+<label for="name" >Full Name: </label><br>
+<input type="text" id="name" required size="40" width="20"><br><br>
+<label for="email">Email Address:</label><br>
+<input type="email" id="email" required size="40" width="20"><br><br>
+<label for="course">Select Course:</label><br>
+<select id="course" required>
+<option value="">Choose Course</option>
+<option>BCA</option>
+<option>B.Tech CSE</option>
+<option>BBA</option>
+<option>B.Com</option>
+</select><br><br>
+
+<button type="submit">Submit Registration</button>
+<button type="reset">Clear</button>
+</form>
+
+</section>
+
+</td>
+</tr>
+</table>
+
+<hr>
+
+<section id="feedback">
+<h2>Student Feedback</h2>
+<p>Share your experience and suggestions to help improve
+the student portal and its services.</p>
+
+<form onsubmit="alert('Thank you for your feedback!'); return false;">
+<label for="rating">Rate Your Experience:</label>
+<select id="rating" required>
+<option value="">Select Rating</option>
+<option>Excellent</option>
+<option>Good</option>
+<option>Average</option>
+<option>Needs Improvement</option>
+</select>
+
+<label for="comments">Suggestions:</label>
+<textarea id="comments" rows="2" cols="25"
+placeholder="Enter feedback" required></textarea>
+
+<button type="submit">Send Feedback</button>
+</form>
+</section>
+
+</main>
+<hr>
+</body>
+</html>

@@ -1,0 +1,216 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration Portal</title>
+</head>
+
+<body bgcolor="#E6F4F9">
+    <table>
+        <tr>
+            <td>
+                <img src="Screenshot 2026-10-16 023745.png"
+                alt="Chitkara University Logo"
+             </td>
+             <td>
+                <center>
+    <h2>CHITKARA UNIVERSITY</h2>
+    <h3>STUDENT REGISTRATION FORM - 2026</h3>
+</center>
+             </td>
+        </tr>
+    </table>
+
+
+
+<hr>
+
+<form action="#" method="post">
+
+<h3>1. Personal Information</h3>
+
+Full Name:
+<input type="text" name="name"
+       placeholder="Full name"
+       minlength="3" maxlength="40"
+       pattern="[A-Za-z ]{3,40}"
+       title="Enter 3 to 40 letters only"
+       required>
+
+Father's Name:
+<input type="text" name="father"
+       minlength="3" maxlength="40"
+       pattern="[A-Za-z ]{3,40}"
+       title="Enter 3 to 40 letters only">
+
+<br><br>
+
+Mother's Name:
+<input type="text" name="mother"
+       minlength="3" maxlength="40"
+       pattern="[A-Za-z ]{3,40}"
+       title="Enter 3 to 40 letters only">
+
+Date of Birth:
+<input type="date" name="dob"
+       min="1990-01-01" max="2010-12-31" required>
+
+<br><br>
+
+Gender:
+<input type="radio" name="gender" value="Male" required>Male
+<input type="radio" name="gender" value="Female">Female
+<input type="radio" name="gender" value="Other">Other
+
+Blood Group:
+<select name="blood" required>
+    <option value="">Select</option>
+    <option>A+</option>
+    <option>A-</option>
+    <option>B+</option>
+    <option>B-</option>
+    <option>O+</option>
+    <option>O-</option>
+    <option>AB+</option>
+    <option>AB-</option>
+</select>
+
+<hr>
+
+<h3>2. Contact Information</h3>
+
+<table width="100%" cellpadding="4">
+<tr>
+<td width="40%" valign="top">
+
+Email Address:<br>
+<input type="email" name="email"
+       placeholder="example@email.com"
+       maxlength="60" required>
+
+<br><br>
+
+Mobile Number:<br>
+<input type="tel" name="phone"
+       pattern="[6-9][0-9]{9}"
+       minlength="10" maxlength="10"
+       title="Enter a valid 10-digit Indian mobile number"
+       required>
+
+<br><br>
+
+Emergency Contact:<br>
+<input type="tel" name="emergency"
+       pattern="[6-9][0-9]{9}"
+       minlength="10" maxlength="10"
+       title="Enter a valid 10-digit Indian mobile number">
+
+</td>
+
+<td valign="top">
+
+Residential Address:<br>
+<textarea name="address" rows="5" cols="35"
+          minlength="10" maxlength="150"
+          placeholder="Enter your full address"
+          required></textarea>
+
+</td>
+</tr>
+</table>
+
+<hr>
+
+<h3>3. Academic Information</h3>
+
+Course:
+<select name="course" required>
+    <option value="">Select Course</option>
+    <option>BCA</option>
+    <option>B.Tech CSE</option>
+    <option>BBA</option>
+    <option>B.Com</option>
+    <option>MBA</option>
+</select>
+
+Year:
+<select name="year" required>
+    <option value="">Select Year</option>
+    <option>First Year</option>
+    <option>Second Year</option>
+    <option>Third Year</option>
+    <option>Fourth Year</option>
+</select>
+
+<br><br>
+
+Roll Number:
+<input type="text" name="roll"
+       pattern="[A-Za-z0-9-]{4,15}"
+       minlength="4" maxlength="15"
+       title="Use 4 to 15 letters, numbers or hyphens"
+       required>
+
+Previous School:
+<input type="text" name="school"
+       minlength="2" maxlength="60" required>
+
+<br><br>
+
+Class 12 Percentage:
+<input type="number" name="marks"
+       min="0" max="100" step="0.01" required>
+
+Passing Year:
+<input type="number" name="yearpass"
+       min="2000" max="2026" required>
+
+<hr>
+
+<h3>4. Other Details</h3>
+
+Nationality:
+<input type="text" name="nationality"
+       value="Indian" minlength="3" maxlength="30" required>
+
+Accommodation:
+<select name="hostel" required>
+    <option value="">Select</option>
+    <option>Hostel</option>
+    <option>Day Scholar</option>
+</select>
+
+Transport:
+<input type="radio" name="transport" value="Yes" required>Yes
+<input type="radio" name="transport" value="No">No
+
+<br><br>
+
+Create Password:
+<input type="password" name="password"
+       minlength="8" maxlength="20"
+       pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9]).{8,20}"
+       title="Use 8-20 characters with an uppercase letter, a lowercase letter and a number"
+       required>
+
+Confirm Password:
+<input type="password" name="confirm"
+       minlength="8" maxlength="20" required>
+
+<br><br>
+
+<input type="checkbox" name="agree" required>
+I confirm that the information provided is correct.
+
+<br><br>
+
+<center>
+    <button type="submit">Submit Registration</button>
+    <button type="reset">Reset Form</button>
+</center>
+
+</form>
+
+</body>
+</html>
