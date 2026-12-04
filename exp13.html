@@ -1,0 +1,243 @@
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Product and Service Showcase</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 18px;
+    font-family: Arial, sans-serif;
+    background: #e8eef7;
+    color: #1e293b;
+}
+
+.page {
+    max-width: 950px;
+    min-height: 700px;
+    margin: auto;
+    padding: 25px;
+    background: white;
+    border: 3px solid #1e40af;
+}
+
+.header {
+    text-align: center;
+    background: #172554;
+    color: white;
+    padding: 22px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.header h1 {
+    margin: 0 0 8px;
+    font-size: 28px;
+}
+
+.header p {
+    margin: 0;
+    color: #bfdbfe;
+}
+
+.intro {
+    text-align: center;
+    padding: 10px;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.container {
+    display: flex;
+    gap: 18px;
+    justify-content: center;
+}
+
+.card {
+    width: 33.33%;
+    min-height: 365px;
+    padding: 20px 15px;
+    margin: 5px 0;
+    border: 2px solid #cbd5e1;
+    border-radius: 12px;
+    background: #f8fafc;
+    text-align: center;
+}
+
+.card h2 {
+    color: #1d4ed8;
+    font-size: 20px;
+}
+
+.icon {
+    font-size: 38px;
+    margin: 8px;
+}
+
+.card p {
+    color: #475569;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.card ul {
+    text-align: left;
+    padding-left: 20px;
+    font-size: 13px;
+    line-height: 2;
+    color: #334155;
+}
+
+.price {
+    font-size: 21px;
+    font-weight: bold;
+    color: #15803d;
+    margin: 15px 0;
+}
+
+.btn {
+    background: #1d4ed8;
+    color: white;
+    padding: 10px 22px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.bottom {
+    margin-top: 20px;
+    padding: 15px;
+    background: #eff6ff;
+    border: 1px solid #93c5fd;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.footer {
+    margin-top: 15px;
+    text-align: center;
+    background: #172554;
+    color: white;
+    padding: 12px;
+    font-size: 13px;
+}
+
+@media print {
+    @page {
+        size: A4;
+        margin: 8mm;
+    }
+
+    body {
+        padding: 0;
+        background: white;
+    }
+
+    .page {
+        min-height: 0;
+        border: 2px solid #1e40af;
+    }
+
+    .card {
+        break-inside: avoid;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="page">
+
+    <div class="header">
+        <h1>PRODUCTS & SERVICES</h1>
+        <p>Innovation • Technology • Quality • Excellence</p>
+    </div>
+
+    <div class="intro">
+        <h2>Explore Our Digital Solutions</h2>
+        <p>
+        We provide modern technology solutions designed to improve
+        creativity, productivity and digital security. Our services
+        focus on quality, innovation and customer satisfaction.
+        </p>
+    </div>
+
+    <div class="container">
+
+        <div class="card">
+            <div class="icon">💻</div>
+            <h2>Web Designing</h2>
+            <p>
+            Build attractive, modern and responsive websites
+            for businesses and individuals.
+            </p>
+            <ul>
+                <li>Creative layouts</li>
+                <li>HTML and CSS</li>
+                <li>Responsive design</li>
+                <li>User-friendly interface</li>
+            </ul>
+            <div class="price">₹999</div>
+            <button class="btn">Explore</button>
+        </div>
+
+        <div class="card">
+            <div class="icon">🔐</div>
+            <h2>Cyber Security</h2>
+            <p>
+            Protect digital information and understand
+            the importance of online safety.
+            </p>
+            <ul>
+                <li>Data protection</li>
+                <li>Network security</li>
+                <li>Security awareness</li>
+                <li>Privacy fundamentals</li>
+            </ul>
+            <div class="price">₹1499</div>
+            <button class="btn">Explore</button>
+        </div>
+
+        <div class="card">
+            <div class="icon">⚙️</div>
+            <h2>Programming</h2>
+            <p>
+            Learn logical thinking and develop
+            practical programming skills.
+            </p>
+            <ul>
+                <li>C programming</li>
+                <li>C++ development</li>
+                <li>Problem solving</li>
+                <li>Mini projects</li>
+            </ul>
+            <div class="price">₹799</div>
+            <button class="btn">Explore</button>
+        </div>
+
+    </div>
+
+    <div class="bottom">
+        <h3>Why Choose Us?</h3>
+        <p>
+        ✔ Quality Work &nbsp; ✔ Affordable Pricing &nbsp;
+        ✔ Modern Technology &nbsp; ✔ Customer Satisfaction
+        </p>
+    </div>
+
+    <div class="footer">
+        <p>PRODUCTS & SERVICES | Designed with Creativity and Innovation</p>
+    </div>
+
+</div>
+
+</body>
+</html>

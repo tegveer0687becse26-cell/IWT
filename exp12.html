@@ -1,0 +1,488 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Personal Student Profile</title>
+
+<style>
+
+/* UNIVERSAL SELECTOR */
+* {
+    box-sizing: border-box;
+}
+
+/* ELEMENT SELECTOR */
+body {
+    margin: 0;
+    padding: 10px;
+    background-color: #e9eff5;
+    color: #263445;
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    line-height: 1.4;
+}
+
+/* MAIN CONTAINER */
+.container {
+    max-width: 850px;
+    margin: auto;
+    background: white;
+    border: 1px solid #cbd5e1;
+}
+
+/* HEADER */
+header {
+    background: #142d4e;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    border-bottom: 5px solid #26a69a;
+}
+
+h1 {
+    font-size: 27px;
+    letter-spacing: 3px;
+    margin: 2px;
+}
+
+.subtitle {
+    color: #9de4dc;
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin: 5px;
+}
+
+/* PROFILE INTRODUCTION */
+.profile-intro {
+    background: #edf5f7;
+    padding: 10px 15px;
+    border-bottom: 1px solid #cbd5e1;
+}
+
+.profile-intro h2 {
+    color: #142d4e;
+    font-size: 19px;
+    margin: 0 0 5px;
+}
+
+/* TWO COLUMN LAYOUT */
+.content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    padding: 10px;
+}
+
+.column {
+    min-width: 0;
+}
+
+/* CLASS SELECTOR */
+.heading {
+    background: #142d4e;
+    color: white;
+    padding: 6px 8px;
+    font-size: 12px;
+    border-left: 4px solid #26a69a;
+    margin: 7px 0;
+    letter-spacing: 0.5px;
+}
+
+/* SECTION */
+section {
+    margin-bottom: 9px;
+    padding: 5px 7px;
+    border: 1px solid #dce4eb;
+    background: #ffffff;
+}
+
+/* ELEMENT SELECTOR */
+p {
+    margin: 4px 0;
+    text-align: justify;
+}
+
+h3 {
+    color: #147d78;
+    font-size: 11px;
+    margin: 5px 0 2px;
+}
+
+/* ID SELECTOR */
+#name {
+    color: #147d78;
+    font-size: 21px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+/* HIGHLIGHT CLASS */
+.highlight {
+    color: #147d78;
+    font-weight: bold;
+}
+
+/* ATTRIBUTE SELECTOR */
+input[type="text"] {
+    border: 1px solid #26a69a;
+    padding: 5px;
+    background: #edf8f7;
+    width: 100%;
+}
+
+/* COMBINED SELECTOR */
+section p {
+    line-height: 1.45;
+}
+
+/* SKILL TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 5px;
+}
+
+th {
+    background: #e1f1f0;
+    color: #142d4e;
+}
+
+td, th {
+    border: 1px solid #cbd5e1;
+    padding: 5px;
+    text-align: left;
+}
+
+ul {
+    padding-left: 17px;
+    margin: 5px 0;
+}
+
+li {
+    margin-bottom: 3px;
+}
+
+/* SPECIFICITY DEMONSTRATION */
+p {
+    color: #263445;
+}
+
+.special {
+    color: blue;
+}
+
+#specific {
+    color: #d35400;
+}
+
+/* INHERITANCE */
+.parent {
+    color: #147d78;
+    font-family: Georgia, serif;
+    font-weight: bold;
+}
+
+.parent span {
+    color: inherit;
+    font-family: inherit;
+}
+
+/* FOOTER */
+footer {
+    background: #142d4e;
+    color: white;
+    text-align: center;
+    padding: 9px;
+    border-top: 4px solid #26a69a;
+    font-size: 9px;
+}
+
+/* PRINT SETTINGS */
+@page {
+    size: A4 portrait;
+    margin: 7mm;
+}
+
+@media print {
+    body {
+        background: white;
+        padding: 0;
+        font-size: 8px;
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+
+    .container {
+        width: 100%;
+        border: none;
+    }
+
+    header {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    .profile-intro {
+        padding: 7px 12px;
+    }
+
+    .content {
+        padding: 6px;
+        gap: 7px;
+    }
+
+    section {
+        padding: 4px 6px;
+        margin-bottom: 5px;
+    }
+
+    .heading {
+        padding: 4px 6px;
+        margin: 4px 0;
+        font-size: 10px;
+    }
+
+    footer {
+        padding: 6px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- HEADER -->
+    <header>
+        <h1>STUDENT PROFILE</h1>
+        <p class="subtitle">
+            COMPUTER SCIENCE | PROGRAMMING | TECHNOLOGY
+        </p>
+        <p style="color:white; text-align:center;">
+            Passionate Learner • Programmer • Fitness Enthusiast
+        </p>
+    </header>
+
+    <!-- PERSONAL INTRODUCTION -->
+    <div class="profile-intro">
+        <h2 id="name">TEGVEER SINGH</h2>
+
+        <p>
+            A Computer Science graduate with a strong interest
+            in programming, cybersecurity and modern technology.
+            I enjoy exploring new concepts, developing technical
+            skills and challenging myself through continuous learning.
+            I believe in discipline, consistency and working towards
+            excellence in everything I do.
+        </p>
+    </div>
+
+    <div class="content">
+
+        <!-- LEFT COLUMN -->
+        <div class="column">
+
+            <section>
+                <h2 class="heading">01 | EDUCATIONAL BACKGROUND</h2>
+
+                <h3>Higher School Education</h3>
+                <p>
+                    <b>Institution:</b> Christ jyoti Senior Secondary Convent School.
+                </p>
+                <p>
+                    Completed schooling with a foundation in
+                    academics, discipline and personal development.
+                </p>
+
+                <h3>Graduation</h3>
+                <p>
+                    <b>University:</b> Chitkara University Institute of Engineering and Technology- University in Punjab. 
+                </p>
+                <p>
+                    <b>Degree:</b> Bachelor's in Computer Science(specialization in cybertechnology)
+                </p>
+                <p>
+                    Developed an understanding of computer systems,
+                    programming concepts and information technology.
+                </p>
+            </section>
+
+            <section>
+                <h2 class="heading">02 | TECHNICAL EXPERTISE</h2>
+
+                <table>
+                    <tr>
+                        <th>Technology</th>
+                        <th>Area of Knowledge</th>
+                    </tr>
+                    <tr>
+                        <td><b>C Programming</b></td>
+                        <td>Logic and problem solving</td>
+                    </tr>
+                    <tr>
+                        <td><b>C++</b></td>
+                        <td>Programming and OOP concepts</td>
+                    </tr>
+                    <tr>
+                        <td><b>Cybersecurity</b></td>
+                        <td>Digital security and protection</td>
+                    </tr>
+                    <tr>
+                        <td><b>HTML & CSS</b></td>
+                        <td>Web development and design</td>
+                    </tr>
+                </table>
+
+                <p class="highlight">
+                    Core Strength: C and C++ Programming
+                </p>
+            </section>
+
+            <section>
+                <h2 class="heading">03 | MY SPECIALITIES</h2>
+
+                <ul>
+                    <li>Strong interest and skills in C programming,Strong skillset and core  knowledge present.</li>
+                    <li>Good understanding of C++ concepts.strong hand in pointers and loops.</li>
+                    <li>Interest in cybersecurity and digital safety.especially strong ethical hacking.</li>
+                    <li>Logical thinking and problem-solving, critical situation solving skills.</li>
+                    <li>Passion for learning new technologies,always open to learning new skills.</li>
+                    <li>Consistent approach towards improvement,Hardwork,and passionate towards goal accomplishment.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2 class="heading">04 | PERSONALITY & WORK ETHIC</h2>
+
+                <p>
+                    # My Personality and Ethics
+
+I consider myself a hardworking, ambitious, kind-hearted, and thoughtful person who believes in becoming a better version of myself every day. My personality is a combination of determination, emotions, curiosity, and a strong desire to achieve something meaningful in life. I like challenging myself, learning new things, and improving my abilities. I believe that every experience, whether good or bad, teaches us something valuable.
+
+One of the most important parts of my personality is that I am a soft-hearted person. I genuinely care about the people around me and often think about their feelings before making decisions. I believe in treating others with kindness, respect, and understanding. I do not like seeing people hurt, and I try my best to support those who matter to me whenever they need someone. I may not always express my emotions openly, but I deeply value the people I am connected to. I believe that being sensitive and emotional is not a weakness; rather, it shows that a person has empathy and the ability to understand others.
+
+At the same time, I consider myself ambitious and determined. I have big goals for my future and want to build a successful career through dedication and consistent effort. I am interested in technology, programming, cybersecurity, and learning practical skills that can help me grow professionally. I also believe in maintaining physical and mental discipline through activities like going to the gym, listening to music, and learning guitar. I enjoy keeping myself occupied with productive activities because I believe that time is one of the most valuable things in life.
+
+When it comes to ethics, I strongly believe in honesty, loyalty, respect .  I prefer being genuine rather than pretending to be someone I am not. I value loyalty in relationships and friendships because I believe trust takes time to build but can be broken very easily. I also believe in respecting everyone's opinions, respecting boundaries, and treating people equally.
+
+Another important value I follow is taking responsibility for my actions.  
+                </p>
+
+                <p class="highlight">
+                    Motto: Stay Focused. Keep Learning. Never Settle.
+                </p>
+            </section>
+
+        </div>
+
+        <!-- RIGHT COLUMN -->
+        <div class="column">
+
+            <section>
+                <h2 class="heading">05 | HOBBIES & INTERESTS</h2>
+
+                <h3>GYM & FITNESS</h3>
+                <p>
+                    Fitness is an important part of my lifestyle.
+                    I enjoy weight training, maintaining discipline
+                    and constantly improving my physical strength.
+                </p>
+
+                <h3>MUSIC & GUITAR</h3>
+                <p>
+                    Music is one of my favourite ways to relax.
+                    I enjoy listening to different genres and have
+                    a special interest in playing the guitar.
+                </p>
+
+                <h3>CODING & TECHNOLOGY</h3>
+                <p>
+                    I enjoy writing code, exploring programming
+                    languages, solving problems and understanding
+                    how technology works behind the scenes.
+                </p>
+            </section>
+
+            <section>
+                <h2 class="heading">06 | AREAS OF INTEREST</h2>
+
+                <ul>
+                    <li>Software development and application development,and software intgrator.</li>
+                    <li>Cybersecurity and ethical hacking,especially intrested for Govt. work</li>
+                    <li>Computer science and emerging technologies such as Artifical intelligence.</li>
+                    <li>Programming and competitive problem solving,logical thinking and reasoning roles.</li>
+                    <li>Personal development and fitness ,these are most crucial to me for a proper functioning brain.</li>
+                    <li>Music and musical instruments such as guitar ,piano and table  i have grip in these.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2 class="heading">07 | STRENGTHS & VALUES</h2>
+
+                <ul>
+                    <li>Self-discipline and time management,always value time more than anything.</li>
+                    <li>Hardworking and goal-oriented mindset,as dedication to goal is must.</li>
+                    <li>Curiosity and willingness to learn,wihtout personal intrest working is useless.</li>
+                    <li>Adaptability and creative thinking,adjust like water as u never know what u might have to adapt next.</li>
+                    <li>Consistency in personal development, as self growth never stops and theres no age to start learning.</li>
+                    <li>Passion for technical knowledge,as technicality is the backbone of developers.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2 class="heading">08 | FUTURE ASPIRATIONS</h2>
+
+                <p>
+                    My goal is to build a successful career in
+                    the computer science and technology industry.
+                    I aim to strengthen my programming abilities,
+                    explore advanced cybersecurity concepts and
+                    work on meaningful technical projects.
+                </p>
+
+                <p>
+                    I want to continuously upgrade my knowledge
+                    and become a skilled professional who can
+                    contribute to innovative solutions.
+                </p>
+            </section>
+
+            <section>
+                <h2 class="heading">09 | My Personal Philosophy – Building Beyond Limits</h2>
+
+                <h3>Beyond the ordinary.</h3>
+
+                <p>I don't define myself only by my grades, qualifications, or technical knowledge. I believe my real identity lies in my ability to think differently, adapt to challenges, and turn curiosity into creativity. I see myself as a lifelong learner who is equally interested in understanding technology and understanding people. I aspire to combine the analytical mindset of a programmer, the discipline of an athlete, the creativity of an artist, and the empathy of a kind-hearted individual. My vision is to become someone whose knowledge creates opportunities, whose character earns trust, and whose work leaves a meaningful impact.</p>
+<div class="potential">
+    <p>01. I am defined by what I am willing to learn, not just what I already know.</p>
+    <p>02. My biggest competition is the person I was yesterday.</p>
+    <p>03. I combine a programmer's logic, an athlete's discipline, and an artist's creativity.</p>
+    <p>04. I don't just want to solve problems; I want to create solutions that matter.</p>
+    <p>05. My ambition is to achieve extraordinary things without losing my kindness and values.</p>
+</div>
+                 </section>
+
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <b>DISCIPLINE • KNOWLEDGE • CONSISTENCY • GROWTH</b>
+        <p>
+            Personal Student Portfolio | Computer Science
+            | Designed with HTML and Internal CSS
+        </p>
+        <p>© 2026 | All Rights Reserved</p>
+    </footer>
+
+</div>
+
+</body>
+</html>

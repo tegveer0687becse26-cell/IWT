@@ -1,0 +1,592 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>THE DAILY TIMES - News Portal</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #edf1f5;
+    color: #202938;
+    font-size: 1rem;
+}
+
+/* MAIN PAGE */
+.container {
+    width: 96%;
+    max-width: 1400px;
+    margin: auto;
+    background: white;
+    min-height: 100vh;
+}
+
+/* HEADER */
+header {
+    background: #10233f;
+    color: white;
+    padding: 1.2rem 2%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.logo {
+    font-size: 2rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #f5b942;
+}
+
+.date {
+    font-size: 0.85rem;
+    color: #d6e2f1;
+}
+
+/* NAVIGATION */
+nav {
+    background: #203d60;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    padding: 0.8rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #f5b942;
+}
+
+/* BREAKING NEWS */
+.breaking {
+    background: #b91c1c;
+    color: white;
+    padding: 0.75rem 1rem;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.breaking span {
+    background: #fff;
+    color: #b91c1c;
+    padding: 4px 8px;
+    margin-right: 10px;
+}
+
+/* MAIN CONTENT */
+.content {
+    display: flex;
+    gap: 1.2rem;
+    padding: 1.2rem;
+    align-items: flex-start;
+}
+
+.main-news {
+    flex: 2.2;
+    min-width: 0;
+}
+
+.sidebar {
+    flex: 1;
+    min-width: 220px;
+}
+
+/* SECTION HEADINGS */
+.section-title {
+    color: #10233f;
+    border-bottom: 3px solid #f5b942;
+    padding-bottom: 0.5rem;
+    margin-bottom: 0.9rem;
+    font-size: 1.2rem;
+}
+
+/* FEATURED STORY */
+.featured {
+    background: #e5edf7;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 1.2rem;
+}
+
+.featured-image {
+    height: 25vh;
+    min-height: 150px;
+    max-height: 240px;
+    background: linear-gradient(120deg, #183b61, #4285a8, #b6cbd9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+.featured-text {
+    padding: 1rem;
+}
+
+.tag {
+    display: inline-block;
+    background: #c62828;
+    color: white;
+    font-size: 0.7rem;
+    padding: 4px 8px;
+    border-radius: 3px;
+    margin-bottom: 0.5rem;
+}
+
+.featured-text h2 {
+    font-size: 1.45rem;
+    color: #10233f;
+    margin-bottom: 0.5rem;
+}
+
+.featured-text p {
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: #475569;
+}
+
+/* NEWS CARDS */
+.news-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+}
+
+.news-card {
+    flex: 1 1 45%;
+    min-width: 180px;
+    background: #f4f6f9;
+    border: 1px solid #d5dce5;
+    border-radius: 6px;
+    padding: 0.85rem;
+}
+
+.news-card h3 {
+    font-size: 0.95rem;
+    color: #183b61;
+    margin: 0.4rem 0;
+}
+
+.news-card p {
+    font-size: 0.8rem;
+    line-height: 1.4;
+    color: #596579;
+}
+
+/* SIDEBAR */
+.side-box {
+    background: #f4f6f9;
+    padding: 0.9rem;
+    border: 1px solid #d5dce5;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+}
+
+.side-box h3 {
+    color: #10233f;
+    border-bottom: 2px solid #f5b942;
+    padding-bottom: 0.5rem;
+    margin-bottom: 0.7rem;
+    font-size: 1rem;
+}
+
+.trending-item {
+    padding: 0.55rem 0;
+    border-bottom: 1px solid #d5dce5;
+    font-size: 0.83rem;
+    line-height: 1.4;
+}
+
+.number {
+    color: #c62828;
+    font-weight: bold;
+    margin-right: 7px;
+}
+
+/* WEATHER / QUICK UPDATES */
+.weather {
+    background: linear-gradient(120deg, #203d60, #327ca0);
+    color: white;
+    padding: 1rem;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+}
+
+.weather h3 {
+    color: #f5d58a;
+    margin-bottom: 0.5rem;
+}
+
+/* FOOTER */
+footer {
+    background: #10233f;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+    font-size: 0.8rem;
+}
+
+/* TABLET BREAKPOINT */
+@media (max-width: 900px) {
+    .content {
+        gap: 0.8rem;
+        padding: 0.8rem;
+    }
+
+    .logo {
+        font-size: 1.7rem;
+    }
+
+    .sidebar {
+        min-width: 190px;
+    }
+
+    .featured-text h2 {
+        font-size: 1.2rem;
+    }
+}
+
+/* MOBILE BREAKPOINT */
+@media (max-width: 600px) {
+    .container {
+        width: 100%;
+    }
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .logo {
+        font-size: 1.6rem;
+    }
+
+    nav {
+        gap: 0.7rem;
+        padding: 0.8rem 0.3rem;
+    }
+
+    nav a {
+        font-size: 0.75rem;
+    }
+
+    .content {
+        flex-direction: column;
+    }
+
+    .main-news,
+    .sidebar {
+        width: 100%;
+    }
+
+    .sidebar {
+        min-width: 0;
+    }
+
+    .featured-image {
+        height: 22vh;
+    }
+
+    .featured-text h2 {
+        font-size: 1.2rem;
+    }
+
+    .news-card {
+        flex: 1 1 100%;
+    }
+
+    .breaking {
+        font-size: 0.75rem;
+    }
+}
+
+/* PRINT - SINGLE PAGE */
+@media print {
+    @page {
+        size: A4;
+        margin: 5mm;
+    }
+
+    body {
+        background: white;
+        font-size: 9px;
+    }
+
+    .container {
+        width: 100%;
+        min-height: 0;
+    }
+
+    header {
+        padding: 8px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    nav {
+        padding: 6px;
+    }
+
+    .content {
+        padding: 8px;
+        gap: 8px;
+    }
+
+    .featured-image {
+        height: 100px;
+        min-height: 100px;
+    }
+
+    .featured-text {
+        padding: 8px;
+    }
+
+    .news-card {
+        padding: 7px;
+    }
+
+    .side-box, .weather {
+        padding: 7px;
+        margin-bottom: 7px;
+    }
+
+    footer {
+        padding: 7px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+    <div class="logo">THE <span>DAILY</span> TIMES</div>
+    <div class="date">WEDNESDAY EDITION | NEWS • FACTS • UPDATES</div>
+</header>
+
+<nav>
+    <a href="#">HOME</a>
+    <a href="#">NATIONAL</a>
+    <a href="#">WORLD</a>
+    <a href="#">BUSINESS</a>
+    <a href="#">TECHNOLOGY</a>
+    <a href="#">SPORTS</a>
+    <a href="#">ENTERTAINMENT</a>
+</nav>
+
+<div class="breaking">
+    <span>BREAKING NEWS</span>
+    Global innovation and technology continue to reshape the future!
+</div>
+
+<div class="content">
+
+<main class="main-news">
+
+    <h2 class="section-title">TOP HEADLINES</h2>
+
+    <div class="featured">
+        <div class="featured-image">
+            WORLD NEWS
+        </div>
+
+        <div class="featured-text">
+            <span class="tag">TOP STORY</span>
+            <h2>Technology and Artificial Intelligence Transform the Modern World</h2>
+            <p>
+            Artificial intelligence, automation and digital innovation
+            are changing industries, education and communication.
+            Experts believe that technology will play a major role
+            in shaping the next generation of opportunities.
+            </p>
+        </div>
+    </div>
+
+    <h2 class="section-title">LATEST NEWS</h2>
+
+    <div class="news-grid">
+
+        <div class="news-card">
+            <span class="tag">NATIONAL</span>
+            <h3>India Focuses on Digital Development</h3>
+            <p>Digital services and technology initiatives are helping
+            improve connectivity, education and public services.</p>
+        </div>
+
+        <div class="news-card">
+            <span class="tag">BUSINESS</span>
+            <h3>Startups Drive New Business Ideas</h3>
+            <p>Young entrepreneurs are introducing innovative solutions
+            in finance, healthcare and technology.</p>
+        </div>
+
+        <div class="news-card">
+            <span class="tag">SPORTS</span>
+            <h3>Young Athletes Make Their Mark</h3>
+            <p>Emerging sports talent continues to inspire audiences
+            with dedication, discipline and outstanding performances.</p>
+        </div>
+
+        <div class="news-card">
+            <span class="tag">SCIENCE</span>
+            <h3>New Discoveries Expand Research</h3>
+            <p>Scientific research continues to explore sustainable
+            energy, space and advanced technologies.</p>
+        </div>
+
+        <div class="news-card">
+            <span class="tag">EDUCATION</span>
+            <h3>Digital Learning Changes Education</h3>
+            <p>Online platforms and interactive tools are creating
+            new ways for students to learn and develop skills.Technology has also made education more engaging through animations, videos, online quizzes, and interactive assignments. Students can explore complex subjects using practical demonstrations and digital simulations.</p>
+
+        <div class="news-card">
+            <span class="tag">WORLD</span>
+            <h3>Global Cooperation for a Better Future</h3>
+            <p>Countries are working together on climate, innovation
+            and sustainable development initiatives.Through international partnerships, governments can share knowledge, resources, and innovative ideas to find solutions to global problems. </p>
+        </div>
+
+    </div>
+
+</main>
+
+<aside class="sidebar">
+
+    <div class="weather">
+        <h3>QUICK UPDATE</h3>
+        <p>Today's Focus: Innovation</p>
+        <p>Technology | Education | Economy</p>
+    </div>
+
+    <div class="side-box">
+        <h3>TRENDING STORIES</h3>
+
+        <div class="trending-item">
+            <span class="number">01.</span>
+            AI and the future of employment
+        </div>
+
+        <div class="trending-item">
+            <span class="number">02.</span>
+            India's growing startup ecosystem
+        </div>
+
+        <div class="trending-item">
+            <span class="number">03.</span>
+            Latest developments in space research
+        </div>
+
+        <div class="trending-item">
+            <span class="number">04.</span>
+            Cybersecurity in the digital age
+        </div>
+
+        <div class="trending-item">
+            <span class="number">05.</span>
+            Future of online education
+        </div>
+    </div>
+
+    <div class="side-box">
+        <h3>TECHNOLOGY CORNER</h3>
+        <div class="trending-item">
+            <b>Artificial Intelligence</b>
+            <p>Smarter tools and automated solutions.</p>
+        </div>
+        <div class="trending-item">
+            <b>Cyber Security</b>
+            <p>Protecting data and digital identities.</p>
+        </div>
+        <div class="trending-item">
+            <b>Green Technology</b>
+            <p>Innovation for a sustainable planet.</p>
+        </div>
+    </div>
+
+    <div class="side-box">
+        <h3>EDITOR'S NOTE</h3>
+        <p style="font-size:0.8rem; line-height:1.5;">
+        Stay informed, question information and
+        explore the world with curiosity.
+        Reliable news builds an informed society.
+        </p>
+    </div>
+
+<style>
+.office {
+    background: #e8eef7;
+    border-left: 4px solid #c99a38;
+    padding: 10px 15px;
+    margin: 10px 1.2rem;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    color: #203d60;
+}
+.office h3 {
+    color: #10233f;
+    margin: 0 0 5px;
+}
+.office p {
+    margin: 3px 0;
+    line-height: 1.4;
+}
+</style>
+
+<div class="office">
+    <h3>📍 NEWS OFFICE & HEADQUARTERS</h3>
+    <p><b>Address:</b> 5th Floor, Washington Business Centre, Washington, D.C., USA.</p>
+    <p><b>Head Office:</b> The Daily Times International Headquarters.</p>
+    <p><b>Mobile:</b> +1 232-XXX-XXXX</p>
+    <p><b>Email:</b> contact@dailytimes.com</p>
+    <ol>
+        1.we provide only real news</ol>
+        <ol>
+            2.we are the 4th pillar of democracy.
+        </ol>
+       <ol>
+        3.we work 24*7 to provide you worldnews.
+    </ol>
+</div>
+
+</aside>
+
+</div>
+
+<footer>
+    THE DAILY TIMES | INFORMING • INSPIRING • CONNECTING
+    <br>
+    Your World. Your News. Your Perspective.
+</footer>
+
+</div>
+
+</body>
+</html>
