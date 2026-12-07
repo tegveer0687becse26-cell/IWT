@@ -1,0 +1,29 @@
+Practical 08 - Metadata SEO
+
+
+
+Aim: Prepare an online college course webpage using suitable meta tags, favicon, page title, semantic elements, headings, and basic SEO practices.
+
+Theory : HTML5 Webpage: HTML5 provides semantic elements such as <header>, <nav>, <main>, <section>, and <footer> to organize webpage content clearly.
+
+2. Metadata: Metadata provides information about a webpage to browsers and search engines. It is added inside the <head> section using the <meta> tag.
+
+3. SEO (Search Engine Optimization): SEO is the process of improving a webpage's visibility in search engine results. Relevant titles, descriptions, keywords, and meaningful content help search engines understand the webpage.
+
+4. Important Metadata Tags:
+
+charset="UTF-8" defines the character encoding.
+
+name="description" provides a short description of the webpage.
+
+name="keywords" lists relevant keywords, although modern search engines generally do not use this tag for ranking.
+
+name="viewport" helps the webpage display properly on different screen sizes.
+
+<title> specifies the title displayed in the browser tab and is important for search results.
+
+
+
+Notes:
+
+Referenced local files not supplied separately: chitkaraunilogo.jpg. Add original assets if available.
