@@ -1,0 +1,19 @@
+Practical 04 - Course Information
+
+
+
+Aim: Develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links.
+
+Theory: HTML (HyperText Markup Language) is used to create and structure webpages. HTML5 provides different elements to organize information in a clear and meaningful way. Lists, tables, hyperlinks, and navigation links are important elements used to develop a course information webpage.
+
+1. Ordered List (<ol>): Displays items in a numbered sequence, useful for steps and instructions.
+
+2. Unordered List (<ul>): Displays items using bullet points to list features and benefits.
+
+3. Nested List: A list inside another list used to display subtopics under main topics.
+
+4. HTML Table (<table>): Displays data in rows and columns using <tr>, <th>, and <td> tags.
+
+5. Hyperlinks (<a>): Connect webpages or resources using the href attribute to specify the destination.
+
+6. Navigation (<nav>): Groups navigation links to help users move between webpage sections.
