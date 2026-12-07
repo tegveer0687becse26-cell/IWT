@@ -1,0 +1,123 @@
+Practical 01 - Client Server HTTP
+
+
+
+Aim: Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+
+Theory: 
+
+Client–Server Architecture:-
+
+Client–Server Architecture is a model in which a client requests services or resources from a server, and the server provides the requested services, resources, or data. A client may be a computer, laptop, mobile device, or web browser, while the server provides data and services over a network.
+
+Working of Client–Server Architecture:-
+
+Client–Server Architecture works on the request-response principle. When a user opens a website, the browser sends a request through the Internet to the web server. The server receives and processes the request. If required, it may communicate with a database to retrieve the needed information. The server then sends the response back to the browser, and the browser displays the result to the user.
+
+Components of Client–Server Architecture:-
+
+1. Client:
+
+The client is the user-side device or application that requests services or resources from the server.
+
+2. Server:
+
+The server receives client requests, processes them, and provides the required services, resources, or data.
+
+3. Network:
+
+The network provides the communication path between the client and server.
+
+4. Database:
+
+The database stores and manages the information required by the application.
+
+HTTP:
+
+HTTP (HyperText Transfer Protocol)
+
+HTTP stands for HyperText Transfer Protocol. It is a communication protocol used between a web browser (client) and a web server. HTTP follows a Request–Response Model and is stateless, which means each request is treated independently. 
+
+HTTP Request and Response
+
+HTTP Request:
+
+An HTTP request is sent by the client to the web server to request a resource or service. For example, when a user opens a webpage, the browser sends a request to the web server.
+
+HTTP Response:
+
+An HTTP response is sent by the server after receiving and processing the client’s request. The server returns the requested resource or information to the client.
+
+HTTP Status Codes:
+
+HTTP status codes indicate the result of an HTTP request.
+
+1xx – Informational: Provides information about the request.
+
+2xx – Success: The request was successfully received and processed.
+
+3xx – Redirection: Further action or redirection is required.
+
+4xx – Client Error: There is an error related to the client’s request.
+
+5xx – Server Error: The server encountered an error while processing the request.
+
+Browser Developer Tools (DevTools)
+
+Browser Developer Tools, also called DevTools, are built-in tools in web browsers that help developers inspect, debug, and analyse webpages.
+
+1. Inspect Elements: View and edit HTML structure.
+
+2. Modify CSS: Change webpage styles.
+
+3. Console: Debug JavaScript and view errors.
+
+4. Network Monitoring: View HTTP requests and responses.
+
+5. Performance Analysis: Analyse website loading performance.
+
+6. Responsive Design Testing: Test webpages on different screen sizes.
+
+Network Tab:
+
+The Network tab in Browser Developer Tools is used to monitor network activity and view the HTTP requests and responses exchanged between the browser and web server.
+
+Procedure:
+
+Open Google Chrome and visit a website.
+
+Press F12 to open Browser Developer Tools.
+
+Click the Network tab.
+
+Refresh the webpage to record network activity.
+
+Observe the HTTP requests displayed in the Network tab.
+
+Click on any request from the list.
+
+Open the Headers section.
+
+Observe the Request URL, Request Method and Status Code.
+
+Observe the available request and response information.
+
+Role of the Network Tab in Debugging:
+
+The Network tab in Browser Developer Tools helps developers examine the communication between the browser and the server. It displays the requests generated while a webpage loads and provides information about each request. Developers can inspect the Request URL, request method, status code, headers, and response details.
+
+This information is useful for identifying missing resources, failed requests, and communication problems. It also helps developers understand how different files are loaded when a webpage is opened. By analysing network activity, developers can better understand webpage loading behaviour and troubleshoot common website issues.
+
+Learning Outcome:
+
+Through this experiment, we learned how to open Browser Developer Tools, use the Network tab, and inspect HTTP requests and responses. We understood the importance of request methods, status codes, and response information in web communication. This practical knowledge provides a foundation for understanding how websites operate and how developers diagnose network-related problems.
+
+Conclusion:
+
+In this experiment, we studied the client–server architecture and understood how clients and servers communicate over a network. We learned how HTTP requests are sent by the client and how the server responds with the requested resources. Using browser Developer Tools, we observed HTTP requests and responses, including status codes and other important details. We also understood the role of web browsers and web servers in accessing websites. This experiment helped us understand the basic working of web communication and the request-response cycle.
+
+
+
+Notes:
+
+This is an observation-based practical; no original source code appears in the document. The HTML file is a supplementary demo for observing HTTP requests.
