@@ -1,0 +1,20 @@
+Practical 10 - Accessibility
+
+
+
+Aim: Improve the college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard-friendly navigation, and appropriate accessibility features to make the webpage usable by a wider range of users.
+
+Theory: 
+
+1. Web Accessibility: Web accessibility means designing webpages so that people with different abilities can access and understand the content.
+
+2. Semantic HTML: Tags such as <header>, <nav>, <main>, <section>, and <footer> give webpage content a meaningful structure.
+
+3. Alternative Text: The alt attribute describes an image for users who cannot see it or use a screen reader.
+
+4. Form Labels: The <label> tag identifies input fields and helps users understand what information they need to enter.
+
+5. Keyboard Accessibility: Users should be able to navigate interactive elements using a keyboard. Proper HTML elements and a logical tab order help improve accessibility.
+
+
+
