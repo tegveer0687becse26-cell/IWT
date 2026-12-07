@@ -1,0 +1,57 @@
+Practical 07 - Form Validation
+
+
+
+Aim: Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes.
+
+Theory Form validation is the process of checking whether the information entered by a user satisfies specified conditions before the form can be submitted. It helps prevent empty fields, incorrectly formatted email addresses, invalid phone numbers, and other unwanted input.
+
+HTML5 provides built-in validation features that can be implemented directly through HTML attributes without writing JavaScript for basic validation.
+
+The important HTML5 validation attributes are:
+
+required: Makes a field compulsory. The form cannot be submitted if the field is empty.
+
+type="email": Checks whether the entered value follows a basic email address format.
+
+type="number": Allows numerical input.
+
+min and max: Specify the minimum and maximum permitted numerical values.
+
+minlength and maxlength: Define the minimum and maximum number of characters allowed in text-based fields.
+
+pattern: Uses a regular expression to specify the required format of an input, such as a 10-digit phone number.
+
+readonly: Prevents the user from editing a field while allowing its value to be submitted.
+
+disabled: Prevents the user from interacting with a field. Its value is not submitted with the form.
+
+Explanation:
+
+HTML Document Structure: The <!DOCTYPE html>, <html>, <head>, and <body> tags define the basic structure of the webpage.
+
+CSS Styling: The <style> tag applies background colours, fonts, borders, spacing and formatting to the registration form.
+
+Form Element: The <form> tag groups all fields and uses the action and method attributes for form submission.
+
+Fieldset and Legend: The <fieldset> and <legend> tags organize personal information, academic details and validation guidelines into separate sections.
+
+Text Input: The type="text" input collects the student's full name and registration information.
+
+Email Validation: The type="email" attribute checks whether the entered email follows a valid email format.
+
+Pattern Attribute: The pattern="[A-Za-z ]+" attribute allows only letters and spaces in the name field, while [0-9]{10} requires exactly ten digits in the phone field.
+
+Length Validation: The minlength and maxlength attributes restrict the name and password lengths to the specified limits.
+
+Password Field: The type="password" input hides entered characters and requires a password between 8 and 15 characters.
+
+Number and Date Fields: The type="number" and type="date" inputs collect age, academic percentage and date of birth.
+
+Min, Max and Step: The min, max and step attributes restrict age and percentage values and allow decimal percentages.
+
+Dropdown and Special Attributes: The <select> and <option> tags provide course choices, while readonly prevents editing the registration ID and disabled prevents editing the status field.
+
+Required Attribute: The required attribute ensures that compulsory fields and the confirmation checkbox are completed before submission.
+
+Submit and Reset Buttons: The submit button validates and submits the form, while the reset button clears the entered information. The <footer> displays the registration portal message.
