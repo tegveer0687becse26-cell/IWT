@@ -1,0 +1,52 @@
+Practical 03 - Semantic Department
+
+
+
+Aim: Build a department webpage using semantic HTML5 elements such as <header>, <nav>, <section>, <article>, <aside>, and <footer>.
+
+Theory: HTML5 introduced a wide range of semantic elements that make webpages more meaningful and structured. Semantic elements are those that clearly describe their purpose both to the developer and to the browser. Unlike generic <div> and <span> tags, semantic tags improve readability, accessibility, and search engine optimization (SEO).
+
+A department webpage is a practical example where semantic elements can be applied. Instead of using only <div> blocks, we can divide the page into logical sections such as header, navigation, content, sidebar, and footer. This makes the webpage easier to design, maintain, and understand.
+
+Header (<header>): Represents the top section of a webpage. It usually contains the department name, logo, or introductory content.
+
+Navigation (<nav>): Defines a block of navigation links that allow users to move between different sections or pages. For example, links to “About,” “Courses,” and “Faculty.”
+
+Section (<section>): Represents a thematic grouping of content. In a department webpage, this could be the “About the Department” section or “Courses Offered.”
+
+Article (<article>): Used for independent, self-contained content. For example, a detailed description of the department or a news update.
+
+Aside (<aside>): Represents content indirectly related to the main content, such as quick links, notices, or advertisements.
+
+Footer (<footer>): Represents the bottom section of a webpage, usually containing copyright, contact information, or closing notes.
+
+Semantic elements are important because they:
+
+Improve Accessibility: Screen readers and assistive technologies can interpret the structure more easily.
+
+Enhance SEO: Search engines understand the layout and importance of content better.
+
+Increase Readability: Developers and students can quickly understand the purpose of each section.
+
+Provide Structure: Pages are logically divided, making them easier to maintain and expand.
+
+Procedure:
+
+Open Visual Studio Code and create a new HTML file named exp3.html.
+
+Write the basic HTML5 structure using <!DOCTYPE html>, <html>, <head> and <body> tags.
+
+Use <header> to display the university name and department heading.
+
+Create a navigation menu using <nav> with links to different sections.
+
+Use <section> and <article> to display department information and courses.
+
+Insert two images using the <img> tag and arrange them beside the text using HTML tables.
+
+Use <aside> for quick links and additional information.
+
+Save the file and open it in a browser to check the layout and image placement.
+
+
+
