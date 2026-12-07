@@ -1,0 +1,52 @@
+Practical 02 - Personal Profile
+
+
+
+Aim: Create a basic HTML5 webpage for a personal profile demonstrating the HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+
+Theory: HTML5 is the fifth and most advanced version of HyperText Markup Language, which is the backbone of all webpages. It was introduced to overcome the limitations of earlier versions of HTML and to provide better support for multimedia, semantic elements, and accessibility. HTML5 is widely used because it is platform-independent, meaning that a webpage written in HTML5 can run on any browser or device without modification.
+
+A webpage is essentially a structured document that browsers interpret and display. The structure of an HTML5 document is divided into two main parts:
+
+Head Section: This section contains metadata about the webpage. Metadata includes the title of the page, links to external stylesheets, scripts, and other information that is not directly visible to the user but is essential for the browser and search engines. For example, the <title> tag defines the text shown in the browser tab, while <meta> tags provide information about character encoding, keywords, and description.
+
+Body Section: This section contains the actual content visible to users. It includes headings, paragraphs, images, links, tables, and forms. The body is where the main content of the webpage is written, and it is displayed directly in the browser window.
+
+Headings: Headings (<h1> to <h6>) are used to define titles and subtitles. <h1> is the most important heading, usually used for the main title, while <h6> is the least important. Headings help organize content and improve readability. They also play a crucial role in search engine optimization (SEO), as search engines use headings to understand the structure of a webpage.
+
+Paragraphs: Paragraphs (<p>) are used to represent blocks of text. They make content readable and structured by breaking it into smaller sections. Paragraphs can also include inline formatting such as bold or italic text.
+
+Text Formatting: HTML provides tags like <b> for bold, <i> for italic, <u> for underline, and <mark> for highlighting text. These formatting options allow developers to emphasize important information and improve the visual appeal of the webpage.
+
+Comments: Comments (<!-- ... -->) are notes written inside the code that are ignored by the browser. They are useful for documentation, explaining code, and making it easier for other developers to understand the structure of the webpage.
+
+Hyperlinks: Hyperlinks (<a href="...">) connect one webpage to another. They are the backbone of web navigation, allowing users to move between pages and websites. Hyperlinks can point to external websites, internal pages within the same site, or even specific sections of a page using anchors.
+
+In summary, HTML5 provides a simple yet powerful way to create webpages. By combining headings, paragraphs, text formatting, comments, and hyperlinks, developers can design webpages that are structured, readable, and easy to navigate.
+
+Explanation:
+
+This experiment focuses on creating a professional and well-organised personal profile webpage.
+
+The webpage displays the student's name, academic details, university name, and profile photograph.
+
+The professional introduction provides a brief overview of the student's background, interests, and learning goals.
+
+The education section presents the degree, specialisation, current year, and institution details.
+
+The technical skills section highlights knowledge of HTML5, C programming, computer fundamentals, and web development.
+
+The areas of interest section describes interests in artificial intelligence, programming, software, and emerging technologies.
+
+The hobbies section presents activities such as reading technology blogs, solving mathematics problems, and exploring AI tools.
+
+The career objective section explains the student's future ambitions and professional aspirations.
+
+A hyperlink provides direct access to the official Chitkara University website for additional information.
+
+The webpage presents all information in a professional layout with clear sections, readable text, and an organised presentation.
+
+Conclusion: Thus, a personal profile webpage was successfully created using HTML5. The experiment demonstrated the use of headings, paragraphs, text formatting, comments, and hyperlinks. By following the procedure and observing the output, we confirmed that HTML5 provides a simple yet powerful way to design webpages that are structured, readable, and easy to navigate.
+
+This experiment also highlights the importance of basic HTML elements in building the foundation of web development. Even though the webpage is simple, it shows how different tags work together to create a meaningful layout. The skills learned here will be useful in future experiments where more advanced features such as CSS styling, multimedia integration, and semantic elements will be added to enhance the webpage design.
+
