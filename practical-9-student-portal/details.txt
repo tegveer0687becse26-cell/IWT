@@ -1,0 +1,17 @@
+Practical 09 - Student Portal
+
+
+
+Aim: Create a college/student portal webpage with a well-organized navigation menu, clearly structured content sections, buttons, forms, and feedback messages. Apply basic UI/UX principles to ensure that the interface is intuitive, consistent, and easy to navigate.
+
+Theory: 
+
+1.Student Portal: A student portal is a webpage that provides students with easy access to academic information, college announcements, course details, and other educational resources.
+
+2. HTML5: HTML5 is used to structure the content of the webpage using headings, paragraphs, lists, links, tables, and semantic elements.
+
+3. Navigation: Navigation links help users move between different sections of a webpage, such as the dashboard, courses, timetable, results, and notices.
+
+4. Semantic Elements: Tags such as <header>, <nav>, <main>, <section>, and <footer> organize webpage content and make the structure easier to understand.
+
+5. Tables and Lists: Tables display structured information such as class schedules, while lists can present announcements and important instructions.
