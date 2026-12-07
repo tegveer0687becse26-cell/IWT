@@ -1,0 +1,14 @@
+Practical 05 - College Event Multimedia
+
+
+
+Aim: Create a college event webpage incorporating images, audio, and video using appropriate HTML5 elements and attributes.
+
+Theory: A college event webpage provides information about events organized by a college, such as technical festivals, workshops, seminars, and cultural programs.
+
+HTML5 is used to structure the content of a webpage. The <header> element displays the heading and introduction, while <nav> provides navigation links. The <section> element groups related content, and <footer> displays information at the bottom of the page.
+
+The <img> tag is used to display images, and the <a> tag creates hyperlinks. Lists organize event activities, while tables display schedules in rows and columns. These elements help create a structured and informative webpage.
+
+
+
