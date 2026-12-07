@@ -1,0 +1,31 @@
+Practical 06 - Student Registration
+
+
+
+Aim: Create an HTML5 form for collecting student information through an online registration portal, including personal fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons.
+
+Theory: An HTML form is used to collect information from users. The <form> tag defines the form, while the <input> tag creates different types of input fields.
+
+The <label> tag provides a description for each field. The <select> and <option> tags create a dropdown list. Radio buttons allow users to select one option from a group, whereas checkboxes allow users to select multiple options.
+
+The <textarea> tag is used for multiline text input. The required attribute makes a field mandatory, while the placeholder attribute displays a hint inside an input field. The submit button sends the form data, and the reset button restores the fields to their initial values.
+
+Explanation of the Program:
+
+HTML Document Structure: The <!DOCTYPE html> declaration defines HTML5, while <html>, <head>, and <body> organize the webpage.
+
+Form Element: The <form> tag groups all input fields and controls used to collect student registration details.
+
+Text and Email Fields: The text and email input types collect the student's name and email address.
+
+Password and Date Fields: The password input hides entered characters, while the date input allows students to select their date of birth.
+
+Radio Buttons: Radio buttons allow students to select one option, such as gender and preferred study mode.
+
+Dropdown List: The <select> and <option> elements provide dropdown menus for selecting academic years and courses.
+
+Checkboxes: Checkboxes allow students to select multiple technical interests, such as programming and web development.
+
+Text Area: The <textarea> element collects multiline information, including the student's address and reason for choosing the course.
+
+Fieldset and Legend: The <fieldset> and <legend> elements group related information into sections for better organization.
